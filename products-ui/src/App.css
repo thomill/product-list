@@ -1,0 +1,52 @@
+/* Basic reset to remove default margin/padding */
+body, ul {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* Style the main header container */
+.site-header {
+    background-color: #333; /* Dark grey background */
+    color: white;
+    padding: 1px 5px; /* Some padding for spacing */
+    display: flex; /* Use Flexbox to align child elements */
+    justify-content: space-between; /* Push logo to left, nav to right */
+    align-items: center; /* Vertically center content */
+}
+
+/* Style the site title/logo */
+.site-header h1 a {
+    color: white;
+    text-decoration: none; /* Remove underline from link */
+    font-size: 20px;
+}
+
+/* Style the navigation list */
+.site-navigation ul {
+    list-style-type: none; /* Remove bullet points */
+    display: flex; /* Arrange navigation items in a row */
+}
+
+.site-navigation ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px; /* Spacing for links */
+    display: block; /* Make the whole area clickable */
+}
+
+/* Add a hover effect for better user experience */
+.site-navigation ul li a:hover {
+    background-color: #555;
+    border-radius: 4px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
